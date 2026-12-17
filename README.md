@@ -29,14 +29,14 @@ This project demonstrates practical knowledge of:
 ## Tools and Technologies Used
 
 | Tool / Technology | Purpose |
-|
-|-- Python 3 | Develop the phishing email analysis script |
-| --Kali Linux | Cybersecurity testing environment |
-| --VMware | Run Kali Linux in a virtual machine |
-| --Email Parser | Read and extract email headers |
-| --Regular Expressions (Regex) | Identify SPF, DKIM and DMARC results |
-| --CSV Module | Generate structured analysis reports |
-
+|---|---|
+| Python 3 | Develop the phishing email analysis script |
+| Kali Linux | Cybersecurity testing environment |
+| VMware | Run Kali Linux in a virtual machine |
+| Email Parser | Read and extract email headers |
+| Regular Expressions (Regex) | Identify SPF, DKIM and DMARC results |
+| CSV Module | Generate structured analysis reports |
+| Nano | Edit Python scripts and documentation |
 
 ## Detection Methodology
 
@@ -101,7 +101,7 @@ These results demonstrate how the tool identifies suspicious email characteristi
 ## Project Folder Structure
 
 ```text
-phishing-lab/
+phishing-email-detection-tool/
 │
 ├── samples/
 │   ├── email1.eml
@@ -114,11 +114,9 @@ phishing-lab/
 │
 ├── screenshots/
 │
-├── evidence/
-│
+├── .gitignore
 ├── phishing_detector.py
-├── README.md
-└── phishing_detector_backup.py
+└── README.md
 ```
 
 ### Folder Description
