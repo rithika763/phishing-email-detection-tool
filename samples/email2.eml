@@ -1,0 +1,26 @@
+From: Billing Department <billing@fast-payments.test>
+To: employee@example.com
+Date: Wed, 9 Dec 2026 10:00:00 +0000
+Subject: Urgent Payment Required - Invoice INV-2026-1045
+Reply-To: payment-support@different-domain.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+X-Lab-Notice: Synthetic training email - no real attachment
+Authentication-Results: mx.example.test;
+    spf=softfail;
+    dkim=none;
+    dmarc=fail
+
+Dear Customer,
+
+Our records indicate that your payment is overdue.
+
+Please find the attached invoice and arrange payment immediately to avoid additional charges.
+
+Attachment mentioned:
+Invoice_INV-2026-1045.xlsm
+
+Please review the invoice and complete the payment as soon as possible.
+
+Regards,
+Billing and Accounts Department

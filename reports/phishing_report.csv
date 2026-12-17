@@ -1,0 +1,4 @@
+File,Sender,Reply-To,Return-Path,Subject,SPF,DKIM,DMARC,Security Findings,Risk Score,Risk Level
+email1.eml,Security Team <security-alert@secure-account-check.test>,account-help@another-domain.test,<unknown@another-domain.test>,Urgent: Your Account Will Be Suspended!,FAIL,NONE,FAIL,Sender and Reply-To addresses are different; Return-Path domain differs from sender domain; SPF authentication issue; DMARC authentication failed,95,HIGH
+email2.eml,Billing Department <billing@fast-payments.test>,payment-support@different-domain.test,Not Found,Urgent Payment Required - Invoice INV-2026-1045,SOFTFAIL,NONE,FAIL,Sender and Reply-To addresses are different; Return-Path header is missing; SPF authentication issue; DMARC authentication failed,65,HIGH
+email3.eml,Project Coordinator <coordinator@company.example>,coordinator@company.example,Not Found,Meeting Confirmation - Project Discussion,PASS,PASS,PASS,Return-Path header is missing,0,LOW

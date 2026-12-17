@@ -1,0 +1,16 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Editor backup files
+*.save
+*~
+phishing_detector_backup.py
+
+# Virtual environment
+venv/
+.venv/
+
+# Sensitive environment files
+.env

@@ -1,0 +1,30 @@
+From: Project Coordinator <coordinator@company.example>
+To: employee@example.com
+Date: Wed, 9 Dec 2026 11:00:00 +0000
+Subject: Meeting Confirmation - Project Discussion
+Reply-To: coordinator@company.example
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+X-Lab-Notice: Synthetic training email - not real email evidence
+Authentication-Results: mx.example;
+    spf=pass;
+    dkim=pass;
+    dmarc=pass
+
+Hello,
+
+This is a confirmation for our upcoming project discussion meeting.
+
+Meeting Details:
+
+Date: 11 December 2026
+Time: 11:00 AM
+Topic: Project Progress and Task Updates
+Location: Conference Room 2
+
+Please review your assigned tasks before the meeting.
+
+If you have any questions, feel free to contact me.
+
+Regards,
+Project Coordinator

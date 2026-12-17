@@ -1,0 +1,41 @@
+PHISHING EMAIL DETECTION REPORT
+=======================================================
+
+=======================================================
+File: email1.eml
+Sender: Security Team <security-alert@secure-account-check.test>
+Reply-To: account-help@another-domain.test
+Return-Path: <unknown@another-domain.test>
+Subject: Urgent: Your Account Will Be Suspended!
+SPF: FAIL
+DKIM: NONE
+DMARC: FAIL
+Security Findings: Sender and Reply-To addresses are different; Return-Path domain differs from sender domain; SPF authentication issue; DMARC authentication failed
+Risk Score: 95
+Risk Level: HIGH
+
+=======================================================
+File: email2.eml
+Sender: Billing Department <billing@fast-payments.test>
+Reply-To: payment-support@different-domain.test
+Return-Path: Not Found
+Subject: Urgent Payment Required - Invoice INV-2026-1045
+SPF: SOFTFAIL
+DKIM: NONE
+DMARC: FAIL
+Security Findings: Sender and Reply-To addresses are different; Return-Path header is missing; SPF authentication issue; DMARC authentication failed
+Risk Score: 65
+Risk Level: HIGH
+
+=======================================================
+File: email3.eml
+Sender: Project Coordinator <coordinator@company.example>
+Reply-To: coordinator@company.example
+Return-Path: Not Found
+Subject: Meeting Confirmation - Project Discussion
+SPF: PASS
+DKIM: PASS
+DMARC: PASS
+Security Findings: Return-Path header is missing
+Risk Score: 0
+Risk Level: LOW
